@@ -1,5 +1,5 @@
 name: rheo_app
-description: "A new Flutter project."
+description: "Rheo - Kod okuma ve anlama becerilerini geliştiren interaktif quiz uygulaması"
 # The following line prevents the package from being accidentally published to
 # pub.dev using `flutter pub publish`. This is preferred for private packages.
 publish_to: 'none' # Remove this line if you wish to publish to pub.dev
@@ -16,7 +16,7 @@ publish_to: 'none' # Remove this line if you wish to publish to pub.dev
 # https://developer.apple.com/library/archive/documentation/General/Reference/InfoPlistKeyReference/Articles/CoreFoundationKeys.html
 # In Windows, build-name is used as the major, minor, and patch parts
 # of the product and file versions while build-number is used as the build suffix.
-version: 1.0.0+1
+version: 1.0.0+4
 
 environment:
   sdk: ^3.10.8
@@ -59,12 +59,14 @@ dependencies:
   shimmer: ^3.0.0
   share_plus: ^12.0.1
   flutter_native_splash: ^2.4.7
-  flutter_local_notifications: ^20.0.0
   firebase_core: ^4.4.0
   firebase_analytics: ^12.1.1
   firebase_crashlytics: ^5.0.7
   flutter_dotenv: ^6.0.0
   http: ^1.6.0
+  webview_flutter: ^4.10.0
+  webview_flutter_android: ^4.3.0
+  path_provider: ^2.1.5
 
 dev_dependencies:
   flutter_test:
@@ -94,7 +96,17 @@ flutter:
     - assets/questions.json
     - assets/sounds/
     - assets/mascot.png
-    - .env
+    - assets/mascot_happy.png
+    - assets/mascot_sad.png
+    - assets/mascot_thinking.png
+    - assets/mascot_celebrating.png
+    - assets/mascot_encouraging.png
+    - assets/mascot_greeting.png
+    - assets/rheo_logo.png
+    - assets/rheo_mascot_icon.png
+    - assets/journey-web/
+    - assets/journey-web/assets/
+    - assets/journey-web/fonts/
 
   # An image asset can refer to one or more resolution-specific "variants", see
   # https://flutter.dev/to/resolution-aware-images
@@ -126,17 +138,17 @@ flutter:
 flutter_launcher_icons:
   android: true
   ios: true
-  image_path: "assets/mascot.png"
+  image_path: "assets/rheo_mascot_icon.png"
   adaptive_icon_background: "#0D0D0F"
-  adaptive_icon_foreground: "assets/mascot.png"
+  adaptive_icon_foreground: "assets/rheo_mascot_icon.png"
 
 # Flutter Native Splash configuration
 flutter_native_splash:
   color: "#0D1B2A"
-  image: "assets/mascot.png"
+  image: "assets/rheo_mascot_icon.png"
   android: true
   ios: true
   web: true
   android_12:
     color: "#0D1B2A"
-    image: "assets/mascot.png"
+    image: "assets/rheo_mascot_icon.png"

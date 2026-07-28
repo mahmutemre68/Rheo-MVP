@@ -1,0 +1,73 @@
+# Dependencies
+node_modules/
+.pnp/
+.pnp.js
+
+# Build outputs
+dist/
+build/
+.next/
+.firebase/
+rheo_app/build/
+rheo-web/dist-firebase/
+rheo-web/dist-gh/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+rheo_app/.env
+*.env
+
+# IDE
+.idea/
+.vscode/
+.claude/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Debug logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+rheo_app/build_log*.txt
+rheo_app/build_ipa_log.txt
+
+# Flutter/Dart
+*.iml
+*.ipr
+*.iws
+.dart_tool/
+.packages
+.pub/
+pubspec.lock
+
+# Python
+__pycache__/
+*.pyc
+*.class
+
+# Vercel
+.vercel
+
+# ── Internal business material — deliberately NOT published ──────────
+# This repository is PUBLIC. The files below are commercial documents, not
+# product code. Delete these lines (or make the repo private) to track them.
+Rheo_K12_Strateji_Raporu.pdf
+rheo-pitchdeck/
+*.pptx
+
+# Signing material and store upload bundles — large, rebuildable, and
+# certificates do not belong in source control.
+AppStore_Upload/
+*.ipa
+*.cer
+*.der
+*.p12
+*.mobileprovision
